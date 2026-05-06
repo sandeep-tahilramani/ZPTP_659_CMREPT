@@ -1,0 +1,1 @@
+sap.ui.controller("com.zptp_659_cmreport.ext.controller.ListReportExt",{onInit:function(){this.getView().byId("listReport").setProperty("useExportToExcel",true)}});
